@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #c7ebf5;
+    padding: 2rem;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    max-width: 950px;
+    margin: auto;
+    border-radius: 15px;
+    justify-content: space-around;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.calculator {
+    background-color: transparent;
+    border-radius: 12px 12px 0 12px;
+    padding: 1.5rem;
+    flex: 1;
+    margin-bottom: 0;
+}
+
+h2, h3 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+input[type="number"] {
+    width: 60%;
+    padding: 0.7rem;
+    margin-top: 0.3rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+
+.row {
+    display: flex;
+}
+
+.row label {
+    flex: 1;
+}
+
+.radio-group {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+    border-radius: 15px;
+    padding: 4px;
+}
+
+.buttons {
+   display: flex;
+   flex-direction: column;
+   gap: 0.4rem;
+   margin-top: 1.5rem;
+}
+
+.calculate-btn {
+    background-color: #f7e375;
+    color: #111;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    justify-content: left;
+}
+
+.calculate-btn:hover {
+    background-color: #ffbf00;
+}
+
+.clear-btn {
+    background-color: transparent;
+    color: #888;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline;
+    
+}
+
+.results {
+    background-color: #1c2a4a;
+    color: #fff;
+    justify-content: center;
+    border-radius: 0px 12px 12px 80px;
+    max-width: 400px;
+    padding: 2rem;
+    margin-top: 0;
+}
+.results h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #fff;
+}
+.results p {
+    color: #ccc;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+.output {
+    text-align: center;
+    padding: 2rem;
+    background-color: #151c2d;
+    max-width: 450px;
+    height: 200px;
+    justify-content: center;
+    border-radius: 10px;
+    border-top: 2px solid #fdd600;
+}
+
+.output p {
+    margin: 0.5rem 0;
+}
+
+.output h1 {
+    font-size: 2.2rem;
+    color: #fdd835;
+    margin: 0.5rem;
+}
+
+.output h2 {
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.repay {
+    border-top: 1px solid #7a7878;
+    margin-top: 1.2rem;
+    padding: 1.5rem;
+}

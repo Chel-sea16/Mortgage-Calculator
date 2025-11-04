@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <!--Left hand side-->
+        <section class="calculator">
+            <h2>Mortgage Calculator <button type="reset" id="clearAll" class="clear-btn" onclick="clearValue">Clear All</button></h2>
+            <form id="mortgage-form">
+                <label>Mortgage Amount
+                    <input type="number" id="amount" placeholder="e.g. £300000" required>
+                </label>
+
+                <div class="row">
+                    <label>Mortgage Term
+                        <input type="number" id="term" placeholder="e.g. 25" required>
+                        <span>years</span>
+                    </label>
+
+                    <label>Interest Rate
+                        <input type="number" id="rate" step="0.01" placeholder="e.g. 5.25" required>
+                        <span>%</span>
+                    </label>
+                </div>
+
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="type" value="repayment" checked>
+                    </label>
+                    <label>
+                        <input type="radio" name="type" value="interest">
+                        Interest Only
+                    </label>
+                </div>
+                <div class="buttons">
+                    <button type="submit" class="calculate-btn">Calculate Repayments</button>
+                </div>
+            </form>
+        </section>
+        <!--Righ hand side-->
+        <section class="results">
+            <h3>Your results</h3>
+            <p class="discription">Your results are shown below based on the information you provided.
+                To adjust the results, edit the form and click "Calculate repayments" again
+            </p>
+            <div class="output">
+                <p>Your monthly repayments</p>
+                <h1 id="monthly">£0.00</h1>
+                <div class="repay">
+                    <p>Total amount you'll repay over the term</p>
+                    <h2 id="total">£0.00</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
